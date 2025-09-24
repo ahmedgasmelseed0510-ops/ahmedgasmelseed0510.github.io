@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Abubkr | E-Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-indigo-600 text-white shadow">
+    <div class="max-w-5xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold">Ahmed Abubkr</h1>
+      <nav>
+        <a href="#about" class="px-3 hover:underline">About</a>
+        <a href="#contact" class="px-3 hover:underline">Contact</a>
+        <a href="#hobbies" class="px-3 hover:underline">Hobbies</a>
+        <a href="#accomplishments" class="px-3 hover:underline">Accomplishments</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gray-100 py-12">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-4">Welcome to My E-Portfolio</h2>
+      <p class="text-lg text-gray-600">Applied Accounting Student | Track & Field Athlete | Aspiring International Competitor</p>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold mb-4">🌟 About Me</h3>
+      <p class="text-gray-700 leading-relaxed">
+        Hello, my name is <strong>Ahmed Abubkr</strong>, and I am currently pursuing a
+        <strong>Bachelor’s degree in Applied Accounting</strong> at the
+        <strong>University of Doha for Science and Technology (UDST)</strong>.
+        I am passionate about finance and accounting and how they support
+        decision-making and organizational success.
+      </p>
+      <p class="mt-4 text-gray-700 leading-relaxed">
+        Outside academics, I am a dedicated <strong>track & field athlete</strong>, specializing in the
+        <strong>800m event</strong>, with the ambition to compete at the
+        <strong>international level</strong>. Athletics has shaped me with
+        discipline, resilience, and time-management skills that also strengthen
+        my academic and career journey.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section id="contact" class="bg-indigo-50 py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold mb-4">📧 Contact Information</h3>
+      <ul class="space-y-2 text-gray-700">
+        <li>Email: <a href="mailto:YourEmail@udst.edu.qa" class="text-indigo-600 hover:underline">YourEmail@udst.edu.qa</a></li>
+        <li>Phone: +974 XXX XXX XXX</li>
+        <li>LinkedIn: <a href="http://www.linkedin.com/in/ahmed-abubkr-323111385" target="_blank" class="text-indigo-600 hover:underline">linkedin.com/in/ahmed-abubkr-323111385</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Hobbies & Interests -->
+  <section id="hobbies" class="py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold mb-4">🎯 Hobbies & Interests</h3>
+      <ul class="list-disc list-inside text-gray-700 space-y-2">
+        <li>Middle-distance running (800m)</li>
+        <li>Personal fitness & athletic training</li>
+        <li>Following global track & field competitions</li>
+        <li>Exploring accounting tools & financial case studies</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Accomplishments -->
+  <section id="accomplishments" class="bg-gray-100 py-12">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold mb-4">🏆 Accomplishments</h3>
+      <ul class="list-disc list-inside text-gray-700 space-y-2">
+        <li>Participation in local track & field competitions (800m event)</li>
+        <li>Strong academic progress in Applied Accounting at UDST</li>
+        <li>[Add certificates, volunteer work, or awards when available]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-600 text-white text-center py-6 mt-12">
+    <p>&copy; 2025 Ahmed Abubkr. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
